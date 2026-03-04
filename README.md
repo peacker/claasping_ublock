@@ -1,4 +1,4 @@
-# CLAASP Symmetric Cipher Analysis of [Ublock](http://www.jcr.cacrnet.org.cn/EN/10.13868/j.cnki.jcr.000334)
+# CLAASP Symmetric Cipher Analysis of [uBlock](http://www.jcr.cacrnet.org.cn/EN/10.13868/j.cnki.jcr.000334)
 
 This repository contains all the scripts used to produce the results presented
 in the research paper "...", eprint: URL
