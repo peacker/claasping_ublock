@@ -1,0 +1,9 @@
+{
+	"block_size": 128,
+	"key_size": 128,
+	"num_rounds": 5,
+	"num_core": 32,
+	"total_time_seconds": 94661.83,
+	"impossible_differentials": [
+	]
+}

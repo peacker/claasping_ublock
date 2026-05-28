@@ -1,0 +1,1 @@
+{"block_size": 128, "key_size": 128, "num_rounds": 4, "total_time_seconds": 35693.58, "impossible_differentials": [{"pt_bit": 21, "ct_bit": 69, "time_seconds": 2.1712}, {"pt_bit": 55, "ct_bit": 53, "time_seconds": 1.7904}]}
