@@ -1,0 +1,13 @@
+{
+	"cipher": "uBlock",
+	"block_size": 128,
+	"key_size": 128,
+	"num_rounds": 5,
+	"input_hamming_weight": 1,
+	"output_hamming_weight": 1,
+	"num_cores": 40,
+	"solver_name": "CRYPTOMINISAT_EXT",
+	"total_time_seconds": 3730.54,
+	"zero_correlation_trails": [
+	]
+}
