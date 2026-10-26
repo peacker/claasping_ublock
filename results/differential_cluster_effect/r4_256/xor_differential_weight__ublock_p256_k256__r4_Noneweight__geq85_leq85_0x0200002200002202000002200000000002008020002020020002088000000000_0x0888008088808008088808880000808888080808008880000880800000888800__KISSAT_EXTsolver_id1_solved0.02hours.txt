@@ -1,0 +1,3 @@
+Weight: None
+Solving time: 0.02 hours
+Trails list: []
