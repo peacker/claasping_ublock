@@ -21,7 +21,7 @@ their output is included in a release manifest.
 | Six- and seven-round independent-round-key differential tables | CLAASP quasidifferential and endpoint characteristic enumeration | Original per-trail logs and signed-sum recomputation absent | Incomplete; seven-round values are bounded by the stated search window. |
 | Differential characteristic rows | CLAASP SAT XOR-differential model | `scripts/find_lower_differential_ublock.sage`; candidate JSON/log files under `results/differential_trails/128/` and `/256/` | Candidate outputs present; a row-by-row input/output/optimality manifest is missing. |
 | Differential–linear construction rows | CLAASP SAT differential–linear model | `scripts/find_lower_differential_linear.sage`; candidate JSON/log files under `results/differential_linear_trails/128/` and `/256/` | Candidate outputs present; a row-by-row input/output manifest is missing. |
-| Linear and clustering rows | CLAASP linear and differential models | Candidate logs in `results/linear_trails/` and clustering data in `results/differential_cluster_effect/` | Raw data present, but producer scripts, row mapping, and signed-sum check are missing. |
+| Linear and clustering rows | CLAASP linear and differential models | Candidate logs in `results/linear_trails/`; `scripts/fse/recompute_cluster_table.py` checks all six bounded clustering rows against `results/differential_cluster_effect/` | Cluster postprocessing now reproducible; producer scripts and optimality evidence remain incomplete. |
 | Related-key impossible differential observations | CLAASP SAT models | Four JSON files in `results/related_key_impossible_differential_trails/` | Outputs present; producer scripts and completeness conditions are absent. |
 | Twelve-round multi-cube key-recovery estimates | Nine-round integral certificate plus an assumed wrong-key survivor model | Paper equations only | Conditional analysis, not a complete attack or executable recovery. |
 
@@ -42,9 +42,13 @@ themselves an optimality certificate.
 | Clustering, rounds 3/4/5, 128-bit | `results/differential_cluster_effect/r3/`, `/r4/`, `/r5/` |
 | Clustering, rounds 3/4/5, 256-bit | `results/differential_cluster_effect/r3_256/`, `/r4_256/`, `/r5_256/` |
 
-The source snapshot contained some unrelated or ambiguously named clustering
-logs. The anonymous draft export omits files named for a different cipher;
-the remaining contents still need to be screened before a row is recomputed.
+Some four-round uBlock clustering logs have `ballet` in their filenames. Their
+nonempty records identify the uBlock CLAASP cipher and share the same endpoint
+differences as the adjacent uBlock-named buckets. The postprocessor checks the
+model identifier in each nonempty file and checks complete, disjoint weight
+coverage. The original filenames are retained for provenance. Two table values
+change by 0.001 when recomputed from the listed trail weights: the three-round
+uBlock-256 row is 24.313 and the five-round uBlock-256 row is 111.927.
 
 ## Present checks
 
@@ -54,14 +58,16 @@ standard Python; the bounded quasidifferential check needs Sage and CLAASP.
 ```sh
 python3 certificate/verify.py
 python3 scripts/fse/verify_sample_trail.py
+python3 scripts/fse/recompute_cluster_table.py
 PYTHONPATH=/path/to/claasp sage -c 'exec(open("scripts/fse/check_certificate_claasp.py").read())'
 PYTHONPATH=/path/to/claasp sage -c 'exec(open("scripts/fse/check_two_round_quasi_bounded.py").read())'
 ```
 
 The first command checks the complete 768-trail certificate. The second checks
-the worked example independently. The third confirms that the certificate's
-S-box and all 65,536 linear-matrix entries agree with CLAASP. The final command
-is only a bounded quasidifferential presence check.
+the worked example independently. The third recomputes the six cluster values
+from listed CLAASP trails. The fourth confirms that the certificate's S-box
+and all 65,536 linear-matrix entries agree with CLAASP. The final command is
+only a bounded quasidifferential presence check.
 
 ## Before anonymous release
 
