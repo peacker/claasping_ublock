@@ -19,11 +19,31 @@ their output is included in a release manifest.
 | Ten-round uBlock-256 integral rows | CLAASP two-subset MILP model | `scripts/fse/scan_fixed_bit_integrals.py` accepts the 256-bit case and selected bits | Producer present; row-specific output still needed. |
 | Two-round fixed-key differential example | CLAASP quasidifferential model | `scripts/fse/check_two_round_quasi_bounded.py` checks that one specified zero-mask weight-16 trail exists | Bounded presence check. It does not establish a master-key distribution. |
 | Six- and seven-round independent-round-key differential tables | CLAASP quasidifferential and endpoint characteristic enumeration | Original per-trail logs and signed-sum recomputation absent | Incomplete; seven-round values are bounded by the stated search window. |
-| Differential characteristic rows | CLAASP SAT XOR-differential model | `scripts/find_lower_differential_ublock.sage` | Search script present; exact row logs and optimum certificates are not mapped yet. |
-| Differential–linear construction rows | CLAASP SAT differential–linear model | `scripts/find_lower_differential_linear.sage` | Search script present; row-specific logs and constraints are not mapped yet. |
-| Linear and clustering rows | CLAASP linear and differential models | No corresponding producer scripts or raw logs in this package | Incomplete |
+| Differential characteristic rows | CLAASP SAT XOR-differential model | `scripts/find_lower_differential_ublock.sage`; candidate JSON/log files under `results/differential_trails/128/` and `/256/` | Candidate outputs present; a row-by-row input/output/optimality manifest is missing. |
+| Differential–linear construction rows | CLAASP SAT differential–linear model | `scripts/find_lower_differential_linear.sage`; candidate JSON/log files under `results/differential_linear_trails/128/` and `/256/` | Candidate outputs present; a row-by-row input/output manifest is missing. |
+| Linear and clustering rows | CLAASP linear and differential models | Candidate logs in `results/linear_trails/` and clustering data in `results/differential_cluster_effect/` | Raw data present, but producer scripts, row mapping, and signed-sum check are missing. |
 | Related-key impossible differential observations | CLAASP SAT models | Four JSON files in `results/related_key_impossible_differential_trails/` | Outputs present; producer scripts and completeness conditions are absent. |
 | Twelve-round multi-cube key-recovery estimates | Nine-round integral certificate plus an assumed wrong-key survivor model | Paper equations only | Conditional analysis, not a complete attack or executable recovery. |
+
+## Representative trail rows
+
+These paths are unique filename patterns in this snapshot. The logs contain
+reported search outputs, but a filename and one found trail are not by
+themselves an optimality certificate.
+
+| Paper row | Candidate raw log |
+| --- | --- |
+| uBlock-128/128, 7-round differential weight 119 | `results/differential_trails/128/*r7__119weight*` |
+| uBlock-256/256, 6-round differential weight 171 | `results/differential_trails/256/*r6__171weight*` |
+| uBlock-128/128, 7-round linear weight 63 | `results/linear_trails/128/*r7__63weight*` |
+| uBlock-256/256, 6-round linear weight 86 | `results/linear_trails/256/*r6__86weight*` |
+| uBlock-128/128, 9-round differential–linear split 6–1–2, weight 114 | `results/differential_linear_trails/128/*r9_6-1-2__114weight*` |
+| uBlock-256/256, 8-round differential–linear split 4–1–3, weight 124 | `results/differential_linear_trails/256/*r8_4-1-3__124weight*` |
+| Clustering, rounds 3/4/5, 128-bit | `results/differential_cluster_effect/r3/`, `/r4/`, `/r5/` |
+| Clustering, rounds 3/4/5, 256-bit | `results/differential_cluster_effect/r3_256/`, `/r4_256/`, `/r5_256/` |
+
+The clustering directories also contain some unrelated or ambiguously named
+logs; their contents must be screened before any row is recomputed from them.
 
 ## Present checks
 
