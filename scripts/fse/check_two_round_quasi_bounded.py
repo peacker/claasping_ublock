@@ -1,7 +1,7 @@
 """Bounded CLAASP check of the manuscript's 2-round uBlock-128/128 endpoints.
 
 Run from the project root with CLAASP's quasi-differential branch:
-    PYTHONPATH=/path/to/claasp sage -c 'exec(open("fse_submission/check_two_round_quasi_bounded.py").read())'
+    PYTHONPATH=/path/to/claasp sage -c 'exec(open("scripts/fse/check_two_round_quasi_bounded.py").read())'
 
 This is only a bounded search; a truncated result is not a fixed-key proof.
 """

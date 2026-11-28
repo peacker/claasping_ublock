@@ -2,7 +2,7 @@
 
 Run from the artifact root with standard Python:
 
-    python3 scripts/fse/recompute_cluster_table.py
+    python3 scripts/fse/recompute_cluster_table.py /path/to/differential_cluster_effect
 
 This sums the listed characteristic probabilities from the CLAASP logs and
 checks that the saved weight buckets cover the reported window once each. It
@@ -10,6 +10,7 @@ does not rerun the trail search or establish that a characteristic outside the
 stated window is absent.
 """
 
+import argparse
 import math
 import re
 from collections import Counter
@@ -77,7 +78,11 @@ def compute_row(root, directory, block, rounds, first_weight, last_weight):
 
 
 def main():
-    root = Path("results/differential_cluster_effect")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("results_root", type=Path,
+                        help="directory containing the archived CLAASP clustering logs")
+    args = parser.parse_args()
+    root = args.results_root
     for directory, block, rounds, first, last, paper_value in ROWS:
         computed, count, trails = compute_row(root, directory, block, rounds, first, last)
         if round(computed, 3) != paper_value:
