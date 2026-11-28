@@ -42,8 +42,9 @@ themselves an optimality certificate.
 | Clustering, rounds 3/4/5, 128-bit | `results/differential_cluster_effect/r3/`, `/r4/`, `/r5/` |
 | Clustering, rounds 3/4/5, 256-bit | `results/differential_cluster_effect/r3_256/`, `/r4_256/`, `/r5_256/` |
 
-The clustering directories also contain some unrelated or ambiguously named
-logs; their contents must be screened before any row is recomputed from them.
+The source snapshot contained some unrelated or ambiguously named clustering
+logs. The anonymous draft export omits files named for a different cipher;
+the remaining contents still need to be screened before a row is recomputed.
 
 ## Present checks
 
