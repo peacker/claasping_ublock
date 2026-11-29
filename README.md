@@ -16,12 +16,25 @@ cross-check the certificate's S-box and linear layer against its uBlock model:
 PYTHONPATH=/path/to/claasp sage -c 'exec(open("scripts/fse/check_certificate_claasp.py").read())'
 ```
 
-The certificate is a proof witness. The original search driver that generated
-these trails is not yet included.
+The certificate is a proof witness. The programs and saved records that
+generated it are in `integral_11r_generation/`. Its README records the CLAASP
+revision, SageMath and Gurobi versions, solver settings, and commands. To
+check that the saved records produced exactly the certificate in this repo:
+
+```sh
+cd integral_11r_generation
+python3 search/records/check_records.py ../certificate
+```
+
+To repeat the search, follow `integral_11r_generation/README.md`. It requires
+CLAASP, SageMath 9.7, Gurobi 12.0.2, and a Gurobi license. The finite
+certificate check above does not require a solver.
 
 ## Available CLAASP experiments
 
 - `scripts/fse/scan_fixed_bit_integrals.py`: two-subset integral cube scan.
+- `integral_11r_generation/search/run_all.sh`: hub and 768-trail generation;
+  see its README for the complete sequence and recorded run.
 - `scripts/fse/check_two_round_quasi_bounded.py`: bounded two-round
   quasidifferential presence check; truncation is inconclusive.
 - `scripts/find_lower_differential_ublock.sage`: differential trail search.

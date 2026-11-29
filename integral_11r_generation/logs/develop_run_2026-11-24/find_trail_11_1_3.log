@@ -1,0 +1,3 @@
+Set parameter LogToConsole to value 0
+[2026-11-24 20:35:08] 11 rounds, constant bits [1], built in 30.8s, Threads=4, TimeLimit=7200.0
+[2026-11-24 22:35:08] const [1] -> bit 3: T (status 9, 7200.0s, 2010 new cuts, pool 2010)

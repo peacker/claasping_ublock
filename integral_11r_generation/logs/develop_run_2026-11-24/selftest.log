@@ -1,0 +1,11 @@
+[2026-11-24 18:25:43] linear layer: both derivations agree; 16 blocks, (rows, columns) per block [(16, 16)]
+[2026-11-24 18:25:43] bit position inside the nibble kept by the linear layer: True
+[2026-11-24 18:25:43] S-box 2SDP minimal transitions: 42 (expected 42)
+[2026-11-24 18:26:18] exact rule vs Sage determinant: 4500/4500 agree (2401 valid, 2099 singular, 1500 of weight > 128, checked on the inverse side)
+Set parameter LogToConsole to value 0
+[2026-11-24 18:27:07] 10R const{1} -> output bit 3, exact rule False, zero matching False: B (status 3, build 26.7s, solve 22.3s), expected B
+Set parameter LogToConsole to value 0
+[2026-11-24 18:27:54] 10R const{1} -> output bit 3, exact rule True, zero matching False: B (status 3, build 26.0s, solve 20.9s), expected B
+Set parameter LogToConsole to value 0
+[2026-11-24 18:29:19] 10R const{1} -> output bit 3, exact rule True, zero matching True: B (status 3, build 26.6s, solve 58.6s), expected B
+[2026-11-24 18:29:19] SELFTEST PASSED

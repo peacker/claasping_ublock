@@ -1,19 +1,20 @@
 """Checks the division trails behind the proof that uBlock-256 has no integral distinguisher based on the
-two-subset division property for 11 or more rounds (Section 3.10 and Appendix C of the paper).
+two-subset division property for 11 or more rounds.
 
 Plain Python 3 (3.6 or later), no other software. Usage: python3 verify.py
 
-What is checked, as in Appendix C.5 of the paper:
+What is checked:
   1. every step s -> s' through the S-box layer is valid in each of the 64 nibbles; the table of valid steps
-     (Appendix C.1 of the paper) is built here from the S-box in sbox.txt by the Moebius transform;
+     is built here from the S-box in sbox.txt by the Moebius transform;
   2. every step a -> b through the linear layer is a ZR step: wt(a) = wt(b) and the square matrix M[b, a]
      (rows of b, columns of a) is invertible over GF(2), with M = N (x) I_4 and N read from matrix_N.txt;
   3. lengths and end points: P_i has 7 rounds and goes from R_i to a state h'_i <= H; T_j has 4 rounds and goes
      from a state h_j >= H to e_j; Q_m has 3.5 rounds, starts at H, and its last S-box output is e_m.
 The junctions h'_i -> (first S-box output of T_j or of Q_m) are also checked directly, for all 2 x 65,536 pairs.
 sbox.txt and matrix_N.txt are compared with the S-box and the linear layer as given in the uBlock specification,
-and the properties of S and M used in the proofs are checked too: (S1), (S2), M invertible, no zero row in M, and
-the four steps of the S-box used to go from r to r + 1 rounds.
+and the properties of S and M used in the proof are checked too: (S1) 1111 -> v is valid only for v = 1111,
+(S2) u -> 0000 is valid only for u = 0000, M is invertible, M has no zero row, and the four steps of the S-box
+used to go from r to r + 1 rounds are valid.
 
 States are 64 hexadecimal digits; bit 0 is the leftmost (most significant) bit, and bits 4t, ..., 4t+3 form
 nibble t (hex digit t). In trails_*.jsonl, "s" lists the inputs s_0, s_1, ... of the S-box layers and "s_prime"
@@ -111,7 +112,7 @@ def permute_bytes(x, p):
 
 def linear_layer(x):
     """The linear layer L of uBlock-256: the steps of a round after the S-box layer, with X = X_0 || X_1, as in
-    Algorithm 1 of the paper."""
+    the uBlock specification."""
     x0, x1 = x >> 128, x & ((1 << 128) - 1)
     x1 ^= x0
     x0 ^= rotate_words(x1, 4)

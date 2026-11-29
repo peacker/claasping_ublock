@@ -1,0 +1,4 @@
+[2026-11-25 01:37:09] workspace WORKSPACE, UB_REPO /path/to/claasp
+[2026-11-25 03:37:27] step 6a done: [2026-11-25 03:37:27] const [1] -> bit 3: U (status 2, 7153.9s, 2040 new cuts, pool 2040), weights [255, 254, 251, 242, 218, 159, 68, 34, 14, 5, 2, 1]
+[2026-11-25 03:38:56] step 6b done: 16 bits from the state after round 7 000000c000000400000000000e600000ee0c70060e0070000000000000c006e0: [2026-11-25 03:38:56] SUMMARY target hub 6ded61c296d0: U=16 B=0 T=0 E=0 of 16; not reached: []
+[2026-11-25 03:38:56] ALL DONE

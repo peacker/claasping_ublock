@@ -1,0 +1,8 @@
+[2026-11-24 18:25:08] workspace WORKSPACE
+[2026-11-24 18:29:20] step 0 done: selftest passed
+[2026-11-24 19:03:34] step 1 done: Algorithm 3, hub 0e770000000000000000000000c760000600ce00070000e00000000000e00e07
+[2026-11-24 20:30:18] step 2 done: trails P_i; cubes still open: []
+[2026-11-24 20:34:04] step 4 done: trails Q_m; bits still open: []
+[2026-11-24 20:34:07] step 5 done: verify/verify.py, exit 0: ALL CHECKS PASSED: every R_i reaches every e_j in 11 rounds, and every e_m after the S-box layer of round 11.
+[2026-11-24 22:35:09] step 6 done: first search, state after round 7
+[2026-11-24 22:35:09] ALL DONE

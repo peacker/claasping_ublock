@@ -1,0 +1,20 @@
+[2026-11-25 03:37:58] target: hub 000000c000000400000000000e600000ee0c70060e0070000000000000c006e0 (weight 34, id 6ded61c296d0), 4 rounds, 16 of 16 to do, Threads=4, TL=1800.0s, zero matching False
+Set parameter LogToConsole to value 0
+[2026-11-25 03:38:03] model built in 4.9s
+[2026-11-25 03:38:07] target 0: U (status 2, 4.1s, 40 new cuts, pool 40)
+[2026-11-25 03:38:08] target 1: U (status 2, 1.3s, 6 new cuts, pool 46)
+[2026-11-25 03:38:10] target 2: U (status 2, 1.8s, 0 new cuts, pool 46)
+[2026-11-25 03:38:11] target 3: U (status 2, 1.2s, 8 new cuts, pool 54)
+[2026-11-25 03:38:13] target 64: U (status 2, 2.1s, 4 new cuts, pool 58)
+[2026-11-25 03:38:19] target 65: U (status 2, 6.0s, 26 new cuts, pool 84)
+[2026-11-25 03:38:22] target 66: U (status 2, 2.9s, 4 new cuts, pool 88)
+[2026-11-25 03:38:25] target 67: U (status 2, 2.5s, 6 new cuts, pool 94)
+[2026-11-25 03:38:27] target 130: U (status 2, 2.6s, 4 new cuts, pool 98)
+[2026-11-25 03:38:29] target 131: U (status 2, 2.2s, 18 new cuts, pool 116)
+[2026-11-25 03:38:35] target 200: U (status 2, 5.2s, 22 new cuts, pool 138)
+[2026-11-25 03:38:37] target 201: U (status 2, 2.7s, 4 new cuts, pool 142)
+[2026-11-25 03:38:41] target 202: U (status 2, 3.5s, 4 new cuts, pool 146)
+[2026-11-25 03:38:42] target 203: U (status 2, 1.4s, 4 new cuts, pool 150)
+[2026-11-25 03:38:54] target 254: U (status 2, 11.5s, 28 new cuts, pool 178)
+[2026-11-25 03:38:56] target 255: U (status 2, 2.1s, 0 new cuts, pool 178)
+[2026-11-25 03:38:56] SUMMARY target hub 6ded61c296d0: U=16 B=0 T=0 E=0 of 16; not reached: []

@@ -1,0 +1,28 @@
+Valid steps u -> v of the S-box (rows u in binary, columns v in hex; * valid and minimal, o valid, . not valid):
+      0123456789abcdef
+0000  *ooooooooooooooo
+0001  .**o*ooo.o.ooo.o
+0010  ..*o*ooo*ooooooo
+0011  ..*o*ooo.*.ooo.o
+0100  .**o*ooo*ooooooo
+0101  ..*..*oo.*.o.o.o
+0110  ..*o*ooo*ooooooo
+0111  ..*...oo.*.o.o.o
+1000  .**o*oo.*ooooooo
+1001  ..*...o..*.o*o.o
+1010  ...**o....*ooooo
+1011  ...........**o.o
+1100  .**o*oo.....oooo
+1101  ......*......*.o
+1110  ...**o........oo
+1111  ...............*
+150 valid steps, 42 of them minimal
+sbox.txt and matrix_N.txt agree with the S-box and the linear layer of the uBlock specification
+(S1) and (S2) hold; M is invertible and has no zero row
+the steps 0111 -> 0010, 1011 -> 1100, 1101 -> 0110, 1110 -> 0100 (from r to r + 1 rounds) are valid
+hub H of weight 38; 256 trails P_i, 256 trails T_j, 256 trails Q_m
+(R) 256 trails P_i: valid, 7 rounds, from R_i to a state h'_i <= H
+(T) 256 trails T_j: valid, 4 rounds, from a state h_j >= H to e_j
+(Q) 256 trails Q_m: valid, 3.5 rounds, from H to e_m at the output of the last S-box layer
+junctions: 65536 of 65536 for P_i -> T_j and 65536 of 65536 for P_i -> Q_m are valid
+ALL CHECKS PASSED: every R_i reaches every e_j in 11 rounds, and every e_m after the S-box layer of round 11.

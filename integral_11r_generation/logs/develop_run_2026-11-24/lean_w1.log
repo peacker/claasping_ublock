@@ -1,0 +1,70 @@
+[2026-11-24 19:04:04] lean reduce: hub 0e770000000000000000000000c760000600ce00070000e00000000000e00e07 (weight 38, id 5bb17df10307), 7 rounds, 256 of 256 to do, Threads=1, TL=900.0s, static cuts up to 0 rows, pool 0 (lazy 0), out WORKSPACE/search/results/lean_reduce_5bb17df10307_w1.jsonl
+[2026-11-24 19:04:04] model built in 0.5s
+[2026-11-24 19:05:20] cube 2: U (status 2, 76.0s, limit 900s, 14 rejected, 66 new cuts, pool 66), reached weight 36
+[2026-11-24 19:05:20] cube 14: U derived from the trail of cube 2
+[2026-11-24 19:08:15] cube 18: U (status 2, 174.8s, limit 900s, 14 rejected, 94 new cuts, pool 160), reached weight 37
+[2026-11-24 19:08:15] cube 30: U derived from the trail of cube 2
+[2026-11-24 19:14:01] cube 34: U (status 2, 345.8s, limit 900s, 59 rejected, 358 new cuts, pool 518), reached weight 35
+[2026-11-24 19:17:24] cube 46: U (status 2, 202.6s, limit 900s, 31 rejected, 184 new cuts, pool 702), reached weight 32
+[2026-11-24 19:17:24] cube 62: U derived from the trail of cube 34
+[2026-11-24 19:19:15] cube 66: U (status 2, 111.4s, limit 900s, 14 rejected, 84 new cuts, pool 786), reached weight 35
+[2026-11-24 19:19:16] cube 78: U derived from the trail of cube 66
+[2026-11-24 19:19:16] cube 82: U derived from the trail of cube 66
+[2026-11-24 19:27:17] cube 86: U (status 2, 480.9s, limit 900s, 83 rejected, 460 new cuts, pool 1246), reached weight 37
+[2026-11-24 19:27:17] cube 122: U derived from the trail of cube 98
+[2026-11-24 19:27:17] cube 126: U derived from the trail of cube 114
+[2026-11-24 19:27:17] cube 130: U derived from the trail of cube 6
+[2026-11-24 19:27:17] cube 134: U derived from the trail of cube 6
+[2026-11-24 19:27:17] cube 138: U derived from the trail of cube 2
+[2026-11-24 19:27:17] cube 142: U derived from the trail of cube 18
+[2026-11-24 19:27:17] cube 146: U derived from the trail of cube 2
+[2026-11-24 19:27:17] cube 150: U derived from the trail of cube 10
+[2026-11-24 19:27:17] cube 154: U derived from the trail of cube 6
+[2026-11-24 19:27:17] cube 158: U derived from the trail of cube 18
+[2026-11-24 19:27:17] cube 162: U derived from the trail of cube 38
+[2026-11-24 19:27:17] cube 166: U derived from the trail of cube 34
+[2026-11-24 19:27:17] cube 170: U derived from the trail of cube 46
+[2026-11-24 19:27:17] cube 174: U derived from the trail of cube 34
+[2026-11-24 19:27:17] cube 178: U derived from the trail of cube 34
+[2026-11-24 19:27:17] cube 182: U derived from the trail of cube 34
+[2026-11-24 19:27:17] cube 186: U derived from the trail of cube 42
+[2026-11-24 19:34:58] cube 190: U (status 2, 460.8s, limit 900s, 66 rejected, 344 new cuts, pool 1590), reached weight 34
+[2026-11-24 19:37:25] cube 9: U (status 2, 145.8s, limit 900s, 19 rejected, 90 new cuts, pool 1680), reached weight 37
+[2026-11-24 19:37:25] cube 25: U derived from the trail of cube 9
+[2026-11-24 19:37:25] cube 29: U derived from the trail of cube 1
+[2026-11-24 19:39:16] cube 33: U (status 2, 111.0s, limit 900s, 8 rejected, 38 new cuts, pool 1718), reached weight 35
+[2026-11-24 19:48:40] cube 45: U (status 2, 563.6s, limit 900s, 72 rejected, 354 new cuts, pool 2072), reached weight 37
+[2026-11-24 19:50:16] cube 77: U (status 2, 95.7s, limit 900s, 7 rejected, 26 new cuts, pool 2098), reached weight 31
+[2026-11-24 19:53:34] cube 101: U (status 2, 198.4s, limit 900s, 27 rejected, 108 new cuts, pool 2206), reached weight 35
+[2026-11-24 19:53:34] cube 113: U derived from the trail of cube 101
+[2026-11-24 20:04:03] cube 117: U (status 2, 628.2s, limit 900s, 67 rejected, 364 new cuts, pool 2570), reached weight 33
+[2026-11-24 20:04:03] cube 27: U derived from the trail of cube 7
+[2026-11-24 20:04:03] cube 31: U derived from the trail of cube 3
+[2026-11-24 20:06:00] cube 35: U (status 2, 116.3s, limit 900s, 12 rejected, 58 new cuts, pool 2628), reached weight 29
+[2026-11-24 20:06:00] cube 39: U derived from the trail of cube 35
+[2026-11-24 20:08:07] cube 43: U (status 2, 125.7s, limit 900s, 10 rejected, 48 new cuts, pool 2676), reached weight 25
+[2026-11-24 20:09:40] cube 47: U (status 2, 93.3s, limit 900s, 16 rejected, 74 new cuts, pool 2750), reached weight 31
+[2026-11-24 20:09:41] cube 51: U derived from the trail of cube 35
+[2026-11-24 20:09:41] cube 55: U derived from the trail of cube 43
+[2026-11-24 20:09:41] cube 59: U derived from the trail of cube 47
+[2026-11-24 20:09:41] cube 63: U derived from the trail of cube 43
+[2026-11-24 20:13:01] cube 67: U (status 2, 199.2s, limit 900s, 23 rejected, 134 new cuts, pool 2884), reached weight 30
+[2026-11-24 20:22:30] cube 75: U (status 2, 568.5s, limit 900s, 35 rejected, 206 new cuts, pool 3090), reached weight 33
+[2026-11-24 20:22:30] cube 151: U derived from the trail of cube 7
+[2026-11-24 20:22:30] cube 155: U derived from the trail of cube 15
+[2026-11-24 20:22:30] cube 159: U derived from the trail of cube 11
+[2026-11-24 20:26:09] cube 163: U (status 2, 218.4s, limit 900s, 20 rejected, 112 new cuts, pool 3202), reached weight 32
+[2026-11-24 20:26:09] cube 175: U derived from the trail of cube 35
+[2026-11-24 20:26:10] cube 179: U derived from the trail of cube 163
+[2026-11-24 20:26:10] cube 183: U derived from the trail of cube 35
+[2026-11-24 20:26:10] cube 187: U derived from the trail of cube 43
+[2026-11-24 20:26:10] cube 191: U derived from the trail of cube 43
+[2026-11-24 20:26:10] cube 195: U derived from the trail of cube 79
+[2026-11-24 20:26:10] cube 199: U derived from the trail of cube 67
+[2026-11-24 20:26:10] cube 203: U derived from the trail of cube 91
+[2026-11-24 20:26:11] cube 207: U derived from the trail of cube 75
+[2026-11-24 20:26:11] cube 211: U derived from the trail of cube 71
+[2026-11-24 20:26:11] cube 215: U derived from the trail of cube 83
+[2026-11-24 20:26:11] cube 219: U derived from the trail of cube 67
+[2026-11-24 20:26:11] cube 223: U derived from the trail of cube 75
+[2026-11-24 20:28:35] cube 227: U (status 2, 142.9s, limit 900s, 15 rejected, 82 new cuts, pool 3284), reached weight 30
