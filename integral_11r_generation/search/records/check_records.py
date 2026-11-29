@@ -24,7 +24,11 @@ def states(hexes):
     return [int(h, 16) for h in hexes]
 
 
+observed = {}
+
+
 def show(text, value):
+    observed[text] = value
     print("%-78s %s" % (text, value))
 
 
@@ -85,3 +89,28 @@ show("  every given Q_m is that trail",
 seconds = (sum(r["check_seconds"] + r.get("grow_seconds", 0) for r in steps) + sum(r["seconds"] for r in reduce_)
            + sum(r["seconds"] for r in last))
 show("solver hours of the searches that found the trails (Algorithm 3, P_i, Q_m)", round(seconds / 3600, 1))
+
+expected = {
+    "self-test of the model (selftest.log)": True,
+    "first search: valid 11-round trail from R_1 to e_3": True,
+    "  ZR inequalities added during the search, solver seconds": (2040, 7153.95),
+    "  weight of its state after round 7": 34,
+    "  output bits j sampled, each e_j reached from that state in 4 rounds": (16, True),
+    "Algorithm 3: bits in the order 0..255": True,
+    "  bits where Feas failed and Max was called, with the weight returned": [(0, 43), (3, 38)],
+    "  final hub equals the given hub.txt": True,
+    "  final check: bits not reached from H": [],
+    "  every given T_j is the trail of bit j": True,
+    "  T_j that start above H (j, weight of the start)": [(0, 43), (1, 43), (2, 43)],
+    "P_i: records of the 4 workers, by verdict": {"U": 256, "T": 1},
+    "  one trail for each cube, and every given P_i is that trail": True,
+    "  by MILP (small model), derived from the trail of another cube": (72, 184),
+    "  every derived P_i equals the trail it was derived from, from s_1 on": True,
+    "Q_m: found by MILP and checked again (last_sbox_units.py)": 256,
+    "  every given Q_m is that trail": True,
+    "solver hours of the searches that found the trails (Algorithm 3, P_i, Q_m)": 5.9,
+}
+for label, value in expected.items():
+    if observed.get(label) != value:
+        sys.exit("RECORD CHECK FAILED: %s (expected %r, got %r)" % (label, value, observed.get(label)))
+print("ALL RECORD CHECKS PASSED")
