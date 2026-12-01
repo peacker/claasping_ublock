@@ -1,0 +1,67 @@
+2026-06-02 19:03:29 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 33
+2026-06-02 19:03:29 PARKISSAT_EXT terminated this search in 6:56:53 (status: UNSATISFIABLE)
+2026-06-03 04:36:10 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 34
+2026-06-03 04:36:10 PARKISSAT_EXT terminated this search in 9:32:37 (status: UNSATISFIABLE)
+2026-06-03 04:36:10 If UNSAT, the next search (w=35.0) is expected to terminate in 13:06:31 or within the time interval [13:06:31, 13:06:31]
+obs_weights = [33, 34]
+obs_solveTime_h = [6.9481, 9.5435]
+next_weights = [35.0, 36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0]
+estim_upperTime_h = [13.1085, 18.0051, 24.7308, 33.9688, 46.6577, 64.0864, 88.0256, 120.9071, 166.0713, 228.1064] # 95% confidence
+estim_expecTime_h = [13.1085, 18.0051, 24.7308, 33.9688, 46.6577, 64.0864, 88.0256, 120.9071, 166.0713, 228.1064] # 60.0° percentile
+estim_lowerTime_h = [13.1085, 18.0051, 24.7308, 33.9688, 46.6577, 64.0864, 88.0256, 120.9071, 166.0713, 228.1064] # 95% confidence
+2026-06-03 18:21:10 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 35
+2026-06-03 18:21:10 PARKISSAT_EXT terminated this search in 13:44:56 (status: UNSATISFIABLE)
+2026-06-03 18:21:10 If UNSAT, the next search (w=36.0) is expected to terminate in 19:34:03 or within the time interval [18:50:36, 20:32:51]
+obs_weights = [33, 34, 35]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489]
+next_weights = [36.0, 37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0]
+estim_upperTime_h = [20.5475, 30.0271, 43.8799, 64.1238, 93.7071, 136.9385, 200.1147, 292.4369, 427.3516, 624.5087] # 95% confidence
+estim_expecTime_h = [19.5675, 27.8486, 39.6342, 56.4077, 80.2797, 114.2546, 162.6078, 231.4244, 329.3645, 468.7534] # 60.0° percentile
+estim_lowerTime_h = [18.8432, 26.1178, 36.2009, 50.1766, 69.5478, 96.3974, 133.6127, 185.1953, 256.6918, 355.7904] # 95% confidence
+2026-06-04 14:36:54 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 36
+2026-06-04 14:36:54 PARKISSAT_EXT terminated this search in 20:15:39 (status: UNSATISFIABLE)
+2026-06-04 14:36:54 If UNSAT, the next search (w=37.0) is expected to terminate in 1 day, 5:13:04 or within the time interval [1 day, 4:23:41, 1 day, 7:22:04]
+obs_weights = [33, 34, 35, 36]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489, 20.2609]
+next_weights = [37.0, 38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0]
+estim_upperTime_h = [31.3678, 46.7607, 69.7071, 103.9139, 154.9068, 230.9229, 344.2418, 513.1687, 764.9917, 1140.3898] # 95% confidence
+estim_expecTime_h = [29.2176, 42.3152, 61.2181, 88.6475, 128.1956, 185.7424, 269.0271, 389.3015, 563.3761, 815.8219] # 60.0° percentile
+estim_lowerTime_h = [28.3947, 40.2349, 57.0056, 80.7732, 114.6804, 162.726, 230.4744, 326.4363, 462.3564, 655.5879] # 95% confidence
+2026-06-05 18:17:10 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 37
+2026-06-05 18:17:10 PARKISSAT_EXT terminated this search in 1 day, 3:40:11 (status: UNSATISFIABLE)
+2026-06-05 18:17:10 If UNSAT, the next search (w=38.0) is expected to terminate in 1 day, 15:22:50 or within the time interval [1 day, 13:58:08, 1 day, 17:11:35]
+obs_weights = [33, 34, 35, 36, 37]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489, 20.2609, 27.6697]
+next_weights = [38.0, 39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0]
+estim_upperTime_h = [41.1932, 59.2465, 85.2946, 122.9342, 177.114, 255.4083, 368.3132, 531.1283, 765.7943, 1104.084] # 95% confidence
+estim_expecTime_h = [39.3806, 55.8268, 79.1393, 112.1503, 158.9761, 225.3849, 319.1116, 452.214, 640.9807, 908.3573] # 60.0° percentile
+estim_lowerTime_h = [37.9688, 52.9174, 73.8054, 103.0204, 143.7999, 200.4221, 279.2821, 389.1711, 542.2981, 755.6759] # 95% confidence
+2026-06-07 12:20:20 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 38
+2026-06-07 12:20:20 PARKISSAT_EXT terminated this search in 1 day, 18:03:06 (status: UNSATISFIABLE)
+2026-06-07 12:20:20 If UNSAT, the next search (w=39.0) is expected to terminate in 2 days, 12:33:12 or within the time interval [2 days, 9:13:16, 2 days, 15:36:41]
+obs_weights = [33, 34, 35, 36, 37, 38]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489, 20.2609, 27.6697, 42.0517]
+next_weights = [39.0, 40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0]
+estim_upperTime_h = [63.6115, 93.3808, 137.2057, 201.3041, 295.2326, 433.0575, 635.289, 931.9354, 1367.1, 2005.4636] # 95% confidence
+estim_expecTime_h = [60.5535, 87.5419, 126.6869, 183.1391, 264.8011, 383.035, 554.0244, 801.4108, 1159.0022, 1678.4818] # 60.0° percentile
+estim_lowerTime_h = [57.221, 81.323, 115.5714, 164.0543, 232.8569, 330.52, 469.8087, 666.0437, 945.1717, 1341.537] # 95% confidence
+2026-06-10 13:44:19 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 39
+2026-06-10 13:44:19 PARKISSAT_EXT terminated this search in 3 days, 1:23:56 (status: UNSATISFIABLE)
+2026-06-10 13:44:19 If UNSAT, the next search (w=40.0) is expected to terminate in 4 days, 13:55:48 or within the time interval [3 days, 20:26:05, 5 days, 9:46:24]
+obs_weights = [33, 34, 35, 36, 37, 38, 39]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489, 20.2609, 27.6697, 42.0517, 73.3988]
+next_weights = [40.0, 41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0]
+estim_upperTime_h = [129.7734, 203.7491, 323.7382, 514.0385, 812.148, 1281.56, 2022.287, 3198.229, 5070.791, 8039.7385] # 95% confidence
+estim_expecTime_h = [109.93, 167.6263, 254.8969, 388.1873, 591.7235, 901.3504, 1373.1841, 2089.2338, 3177.3971, 4835.5004] # 60.0° percentile
+estim_lowerTime_h = [92.4347, 134.8989, 196.3263, 285.19, 415.119, 603.6234, 876.1612, 1268.9728, 1837.8948, 2661.8836] # 95% confidence
+2026-06-15 01:30:19 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 40
+2026-06-15 01:30:19 PARKISSAT_EXT terminated this search in 4 days, 11:45:55 (status: UNSATISFIABLE)
+2026-06-15 01:30:19 If UNSAT, the next search (w=41.0) is expected to terminate in 6 days, 23:18:20 or within the time interval [5 days, 23:01:16, 8 days, 1:40:31]
+obs_weights = [33, 34, 35, 36, 37, 38, 39, 40]
+obs_solveTime_h = [6.9481, 9.5435, 13.7489, 20.2609, 27.6697, 42.0517, 73.3988, 107.7653]
+next_weights = [41.0, 42.0, 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0, 50.0]
+estim_upperTime_h = [193.6752, 304.4757, 480.9709, 757.8587, 1188.9538, 1869.5063, 2932.3704, 4589.2288, 7188.7009, 11304.8532] # 95% confidence
+estim_expecTime_h = [167.3057, 255.1259, 388.1307, 592.1681, 902.4598, 1376.6608, 2094.5838, 3192.5762, 4869.9244, 7421.3403] # 60.0° percentile
+estim_lowerTime_h = [143.0211, 211.1999, 311.6567, 459.0666, 675.7623, 990.3743, 1451.6498, 2134.9512, 3145.7843, 4635.3028] # 95% confidence
+2026-07-02 04:29:55 ublock_p256_k256_o256_r5 has no xor_linear trail of weight <= 42
+2026-07-02 04:29:55 PARKISSAT_EXT terminated this search in 8 days, 4:26:39 (status: UNSATISFIABLE)
