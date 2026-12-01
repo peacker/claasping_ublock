@@ -1,0 +1,516 @@
+{
+ "cipher": "UblockBlockCipher",
+ "cipher_args": {},
+ "cipher_id": "ublock_independent_keys_p128_k256_o128_r1",
+ "rounds": 1,
+ "block_size": 128,
+ "input_difference": "0x40000000000000000000000000000000",
+ "output_difference": "0x40400000044400000400004444000004",
+ "weight": 2,
+ "origin": "given differential and weight",
+ "arguments": {
+  "cipher": "UblockBlockCipher",
+  "cipher_args": "{\"block_bit_size\": 128, \"key_bit_size\": 128}",
+  "rounds": 1,
+  "differential": [
+   "0x40000000000000000000000000000000",
+   "0x40400000044400000400004444000004"
+  ],
+  "weight": 2,
+  "min_weight": 0,
+  "jobs": 4,
+  "extra": 6,
+  "below": 0,
+  "count_extra": 10,
+  "diff_extra": 10,
+  "char_extra": 4,
+  "max_sbox_bits": 4,
+  "sat_solver": "CADICAL_EXT",
+  "boundary_last_only": false,
+  "check_only": false,
+  "independent_round_keys": true,
+  "list_differentials": null
+ },
+ "finished": true,
+ "characteristic": {
+  "components_values": {
+   "plaintext": {
+    "value": "0x40000000000000000000000000000000"
+   },
+   "key": {
+    "value": "0x0000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "xor_0_0": {
+    "value": "0x40000000000000000000000000000000"
+   },
+   "sbox_0_1": {
+    "value": "0x4"
+   },
+   "sbox_0_2": {
+    "value": "0x0"
+   },
+   "sbox_0_3": {
+    "value": "0x0"
+   },
+   "sbox_0_4": {
+    "value": "0x0"
+   },
+   "sbox_0_5": {
+    "value": "0x0"
+   },
+   "sbox_0_6": {
+    "value": "0x0"
+   },
+   "sbox_0_7": {
+    "value": "0x0"
+   },
+   "sbox_0_8": {
+    "value": "0x0"
+   },
+   "sbox_0_9": {
+    "value": "0x0"
+   },
+   "sbox_0_10": {
+    "value": "0x0"
+   },
+   "sbox_0_11": {
+    "value": "0x0"
+   },
+   "sbox_0_12": {
+    "value": "0x0"
+   },
+   "sbox_0_13": {
+    "value": "0x0"
+   },
+   "sbox_0_14": {
+    "value": "0x0"
+   },
+   "sbox_0_15": {
+    "value": "0x0"
+   },
+   "sbox_0_16": {
+    "value": "0x0"
+   },
+   "sbox_0_17": {
+    "value": "0x0"
+   },
+   "sbox_0_18": {
+    "value": "0x0"
+   },
+   "sbox_0_19": {
+    "value": "0x0"
+   },
+   "sbox_0_20": {
+    "value": "0x0"
+   },
+   "sbox_0_21": {
+    "value": "0x0"
+   },
+   "sbox_0_22": {
+    "value": "0x0"
+   },
+   "sbox_0_23": {
+    "value": "0x0"
+   },
+   "sbox_0_24": {
+    "value": "0x0"
+   },
+   "sbox_0_25": {
+    "value": "0x0"
+   },
+   "sbox_0_26": {
+    "value": "0x0"
+   },
+   "sbox_0_27": {
+    "value": "0x0"
+   },
+   "sbox_0_28": {
+    "value": "0x0"
+   },
+   "sbox_0_29": {
+    "value": "0x0"
+   },
+   "sbox_0_30": {
+    "value": "0x0"
+   },
+   "sbox_0_31": {
+    "value": "0x0"
+   },
+   "sbox_0_32": {
+    "value": "0x0"
+   },
+   "xor_0_33": {
+    "value": "0x4000000000000000"
+   },
+   "rot_0_34": {
+    "value": "0x00000004"
+   },
+   "rot_0_35": {
+    "value": "0x00000000"
+   },
+   "xor_0_36": {
+    "value": "0x4000000400000000"
+   },
+   "rot_0_37": {
+    "value": "0x00000440"
+   },
+   "rot_0_38": {
+    "value": "0x00000000"
+   },
+   "xor_0_39": {
+    "value": "0x4000044000000000"
+   },
+   "rot_0_40": {
+    "value": "0x00044040"
+   },
+   "rot_0_41": {
+    "value": "0x00000000"
+   },
+   "xor_0_42": {
+    "value": "0x4004404400000000"
+   },
+   "rot_0_43": {
+    "value": "0x04440044"
+   },
+   "rot_0_44": {
+    "value": "0x00000000"
+   },
+   "xor_0_45": {
+    "value": "0x4444040400000000"
+   },
+   "xor_0_46": {
+    "value": "0x0440444000000000"
+   },
+   "permutation_0_47": {
+    "value": "0x4040000004440000"
+   },
+   "permutation_0_48": {
+    "value": "0x0400004444000004"
+   },
+   "xor_0_71": {
+    "value": "0x40400000044400000400004444000004"
+   },
+   "cipher_output_0_73": {
+    "value": "0x40400000044400000400004444000004"
+   }
+  }
+ },
+ "characteristic_trails": {
+  "4": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 137
+  },
+  "3": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 142
+  },
+  "5": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 142
+  },
+  "2": {
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 2,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 246
+  },
+  "8": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 124
+  },
+  "7": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 126
+  },
+  "6": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 131
+  }
+ },
+ "characteristics_per_weight": {
+  "3": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "4": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "2": {
+   "count": 1,
+   "complete": true,
+   "seconds": 2,
+   "characteristics": [
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x40000000000000000000000000000000"
+      },
+      "key": {
+       "value": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x40000000000000000000000000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x4"
+      },
+      "sbox_0_2": {
+       "value": "0x0"
+      },
+      "sbox_0_3": {
+       "value": "0x0"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x0"
+      },
+      "sbox_0_20": {
+       "value": "0x0"
+      },
+      "sbox_0_21": {
+       "value": "0x0"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x4000000000000000"
+      },
+      "rot_0_34": {
+       "value": "0x00000004"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x4000000400000000"
+      },
+      "rot_0_37": {
+       "value": "0x00000440"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x4000044000000000"
+      },
+      "rot_0_40": {
+       "value": "0x00044040"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x4004404400000000"
+      },
+      "rot_0_43": {
+       "value": "0x04440044"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x4444040400000000"
+      },
+      "xor_0_46": {
+       "value": "0x0440444000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x4040000004440000"
+      },
+      "permutation_0_48": {
+       "value": "0x0400004444000004"
+      },
+      "xor_0_71": {
+       "value": "0x40400000044400000400004444000004"
+      },
+      "cipher_output_0_73": {
+       "value": "0x40400000044400000400004444000004"
+      }
+     }
+    }
+   ]
+  },
+  "6": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "5": {
+   "count": 0,
+   "complete": true,
+   "seconds": 2,
+   "characteristics": []
+  },
+  "7": {
+   "count": 0,
+   "complete": true,
+   "seconds": 2,
+   "characteristics": []
+  },
+  "8": {
+   "count": 0,
+   "complete": true,
+   "seconds": 2,
+   "characteristics": []
+  },
+  "9": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "10": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "11": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "12": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  }
+ },
+ "other_characteristics": [],
+ "errors": [],
+ "nonlinear_active": 1,
+ "characteristic_key_dependence": {
+  "key_bits_claasp_index": [],
+  "average_times_2^max_weight": 1,
+  "max_weight": 2,
+  "distribution": [
+   {
+    "p_times_2^max_weight": 1,
+    "fraction_of_keys": 1.0
+   }
+  ],
+  "key_dependent": false
+ },
+ "contributions_per_weight": {
+  "4": 0,
+  "3": 0,
+  "5": 0,
+  "2": 0.25,
+  "8": 0,
+  "7": 0,
+  "6": 0
+ },
+ "tail_fraction": 0.0,
+ "series_open": false,
+ "differential_average_times_2^w": 1.0,
+ "differential_key_dependence": {
+  "key_bits_claasp_index": [],
+  "average_times_2^max_weight": 1,
+  "max_weight": 2,
+  "distribution": [
+   {
+    "p_times_2^max_weight": 1,
+    "fraction_of_keys": 1.0
+   }
+  ],
+  "key_dependent": false
+ },
+ "differential_analyzed_characteristics": 1,
+ "differential_analyzed_fraction": 1.0,
+ "extended_key_size": 256,
+ "extended_key_size_note": "master key_bit_size (see arguments.cipher_args) times the number of independent round-key copies needed for this many rounds -- not the same as the master key size"
+}

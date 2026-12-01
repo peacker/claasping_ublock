@@ -1,0 +1,7343 @@
+{
+ "cipher": "UblockBlockCipher",
+ "cipher_args": {},
+ "cipher_id": "ublock_independent_keys_p128_k512_o128_r3",
+ "rounds": 3,
+ "block_size": 128,
+ "input_difference": "0x04400000000000000044400000000000",
+ "output_difference": "0x00044004444404004400444044400040",
+ "weight": 26,
+ "origin": "given differential and weight",
+ "arguments": {
+  "cipher": "UblockBlockCipher",
+  "cipher_args": "{\"block_bit_size\": 128, \"key_bit_size\": 128}",
+  "rounds": 3,
+  "differential": [
+   "0x04400000000000000044400000000000",
+   "0x00044004444404004400444044400040"
+  ],
+  "weight": 26,
+  "min_weight": 0,
+  "jobs": 16,
+  "extra": 12,
+  "below": 0,
+  "count_extra": 10,
+  "diff_extra": 14,
+  "char_extra": 10,
+  "max_sbox_bits": 4,
+  "sat_solver": "CADICAL_EXT",
+  "boundary_last_only": false,
+  "check_only": false,
+  "independent_round_keys": true,
+  "list_differentials": null
+ },
+ "finished": true,
+ "characteristic": {
+  "components_values": {
+   "plaintext": {
+    "value": "0x04400000000000000044400000000000"
+   },
+   "key": {
+    "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+   },
+   "xor_0_0": {
+    "value": "0x04400000000000000044400000000000"
+   },
+   "sbox_0_1": {
+    "value": "0x0"
+   },
+   "sbox_0_2": {
+    "value": "0x4"
+   },
+   "sbox_0_3": {
+    "value": "0x4"
+   },
+   "sbox_0_4": {
+    "value": "0x0"
+   },
+   "sbox_0_5": {
+    "value": "0x0"
+   },
+   "sbox_0_6": {
+    "value": "0x0"
+   },
+   "sbox_0_7": {
+    "value": "0x0"
+   },
+   "sbox_0_8": {
+    "value": "0x0"
+   },
+   "sbox_0_9": {
+    "value": "0x0"
+   },
+   "sbox_0_10": {
+    "value": "0x0"
+   },
+   "sbox_0_11": {
+    "value": "0x0"
+   },
+   "sbox_0_12": {
+    "value": "0x0"
+   },
+   "sbox_0_13": {
+    "value": "0x0"
+   },
+   "sbox_0_14": {
+    "value": "0x0"
+   },
+   "sbox_0_15": {
+    "value": "0x0"
+   },
+   "sbox_0_16": {
+    "value": "0x0"
+   },
+   "sbox_0_17": {
+    "value": "0x0"
+   },
+   "sbox_0_18": {
+    "value": "0x0"
+   },
+   "sbox_0_19": {
+    "value": "0x4"
+   },
+   "sbox_0_20": {
+    "value": "0x4"
+   },
+   "sbox_0_21": {
+    "value": "0x4"
+   },
+   "sbox_0_22": {
+    "value": "0x0"
+   },
+   "sbox_0_23": {
+    "value": "0x0"
+   },
+   "sbox_0_24": {
+    "value": "0x0"
+   },
+   "sbox_0_25": {
+    "value": "0x0"
+   },
+   "sbox_0_26": {
+    "value": "0x0"
+   },
+   "sbox_0_27": {
+    "value": "0x0"
+   },
+   "sbox_0_28": {
+    "value": "0x0"
+   },
+   "sbox_0_29": {
+    "value": "0x0"
+   },
+   "sbox_0_30": {
+    "value": "0x0"
+   },
+   "sbox_0_31": {
+    "value": "0x0"
+   },
+   "sbox_0_32": {
+    "value": "0x0"
+   },
+   "xor_0_33": {
+    "value": "0x0404400000000000"
+   },
+   "rot_0_34": {
+    "value": "0x40440000"
+   },
+   "rot_0_35": {
+    "value": "0x00000000"
+   },
+   "xor_0_36": {
+    "value": "0x4404000000000000"
+   },
+   "rot_0_37": {
+    "value": "0x04000044"
+   },
+   "rot_0_38": {
+    "value": "0x00000000"
+   },
+   "xor_0_39": {
+    "value": "0x0004404400000000"
+   },
+   "rot_0_40": {
+    "value": "0x04404400"
+   },
+   "rot_0_41": {
+    "value": "0x00000000"
+   },
+   "xor_0_42": {
+    "value": "0x4044440000000000"
+   },
+   "rot_0_43": {
+    "value": "0x40040444"
+   },
+   "rot_0_44": {
+    "value": "0x00000000"
+   },
+   "xor_0_45": {
+    "value": "0x4000440000000000"
+   },
+   "xor_0_46": {
+    "value": "0x0044000000000000"
+   },
+   "permutation_0_47": {
+    "value": "0x4400000000000000"
+   },
+   "permutation_0_48": {
+    "value": "0x4400004000000000"
+   },
+   "intermediate_output_0_50": {
+    "value": "0x44000000000000004400004000000000"
+   },
+   "xor_1_0": {
+    "value": "0x44000000000000004400004000000000"
+   },
+   "sbox_1_1": {
+    "value": "0x4"
+   },
+   "sbox_1_2": {
+    "value": "0x4"
+   },
+   "sbox_1_3": {
+    "value": "0x0"
+   },
+   "sbox_1_4": {
+    "value": "0x0"
+   },
+   "sbox_1_5": {
+    "value": "0x0"
+   },
+   "sbox_1_6": {
+    "value": "0x0"
+   },
+   "sbox_1_7": {
+    "value": "0x0"
+   },
+   "sbox_1_8": {
+    "value": "0x0"
+   },
+   "sbox_1_9": {
+    "value": "0x0"
+   },
+   "sbox_1_10": {
+    "value": "0x0"
+   },
+   "sbox_1_11": {
+    "value": "0x0"
+   },
+   "sbox_1_12": {
+    "value": "0x0"
+   },
+   "sbox_1_13": {
+    "value": "0x0"
+   },
+   "sbox_1_14": {
+    "value": "0x0"
+   },
+   "sbox_1_15": {
+    "value": "0x0"
+   },
+   "sbox_1_16": {
+    "value": "0x0"
+   },
+   "sbox_1_17": {
+    "value": "0x4"
+   },
+   "sbox_1_18": {
+    "value": "0x4"
+   },
+   "sbox_1_19": {
+    "value": "0x0"
+   },
+   "sbox_1_20": {
+    "value": "0x0"
+   },
+   "sbox_1_21": {
+    "value": "0x0"
+   },
+   "sbox_1_22": {
+    "value": "0x0"
+   },
+   "sbox_1_23": {
+    "value": "0x4"
+   },
+   "sbox_1_24": {
+    "value": "0x0"
+   },
+   "sbox_1_25": {
+    "value": "0x0"
+   },
+   "sbox_1_26": {
+    "value": "0x0"
+   },
+   "sbox_1_27": {
+    "value": "0x0"
+   },
+   "sbox_1_28": {
+    "value": "0x0"
+   },
+   "sbox_1_29": {
+    "value": "0x0"
+   },
+   "sbox_1_30": {
+    "value": "0x0"
+   },
+   "sbox_1_31": {
+    "value": "0x0"
+   },
+   "sbox_1_32": {
+    "value": "0x0"
+   },
+   "xor_1_33": {
+    "value": "0x0000004000000000"
+   },
+   "rot_1_34": {
+    "value": "0x00000400"
+   },
+   "rot_1_35": {
+    "value": "0x00000000"
+   },
+   "xor_1_36": {
+    "value": "0x4400040000000000"
+   },
+   "rot_1_37": {
+    "value": "0x00040044"
+   },
+   "rot_1_38": {
+    "value": "0x00000000"
+   },
+   "xor_1_39": {
+    "value": "0x0004000400000000"
+   },
+   "rot_1_40": {
+    "value": "0x04000400"
+   },
+   "rot_1_41": {
+    "value": "0x00000000"
+   },
+   "xor_1_42": {
+    "value": "0x4000000000000000"
+   },
+   "rot_1_43": {
+    "value": "0x00040000"
+   },
+   "rot_1_44": {
+    "value": "0x00000000"
+   },
+   "xor_1_45": {
+    "value": "0x0000000400000000"
+   },
+   "xor_1_46": {
+    "value": "0x4000000400000000"
+   },
+   "permutation_1_47": {
+    "value": "0x0004000040000000"
+   },
+   "permutation_1_48": {
+    "value": "0x0000000000000004"
+   },
+   "intermediate_output_1_50": {
+    "value": "0x00040000400000000000000000000004"
+   },
+   "xor_2_0": {
+    "value": "0x00040000400000000000000000000004"
+   },
+   "sbox_2_1": {
+    "value": "0x0"
+   },
+   "sbox_2_2": {
+    "value": "0x0"
+   },
+   "sbox_2_3": {
+    "value": "0x0"
+   },
+   "sbox_2_4": {
+    "value": "0x4"
+   },
+   "sbox_2_5": {
+    "value": "0x0"
+   },
+   "sbox_2_6": {
+    "value": "0x0"
+   },
+   "sbox_2_7": {
+    "value": "0x0"
+   },
+   "sbox_2_8": {
+    "value": "0x0"
+   },
+   "sbox_2_9": {
+    "value": "0x4"
+   },
+   "sbox_2_10": {
+    "value": "0x0"
+   },
+   "sbox_2_11": {
+    "value": "0x0"
+   },
+   "sbox_2_12": {
+    "value": "0x0"
+   },
+   "sbox_2_13": {
+    "value": "0x0"
+   },
+   "sbox_2_14": {
+    "value": "0x0"
+   },
+   "sbox_2_15": {
+    "value": "0x0"
+   },
+   "sbox_2_16": {
+    "value": "0x0"
+   },
+   "sbox_2_17": {
+    "value": "0x0"
+   },
+   "sbox_2_18": {
+    "value": "0x0"
+   },
+   "sbox_2_19": {
+    "value": "0x0"
+   },
+   "sbox_2_20": {
+    "value": "0x0"
+   },
+   "sbox_2_21": {
+    "value": "0x0"
+   },
+   "sbox_2_22": {
+    "value": "0x0"
+   },
+   "sbox_2_23": {
+    "value": "0x0"
+   },
+   "sbox_2_24": {
+    "value": "0x0"
+   },
+   "sbox_2_25": {
+    "value": "0x0"
+   },
+   "sbox_2_26": {
+    "value": "0x0"
+   },
+   "sbox_2_27": {
+    "value": "0x0"
+   },
+   "sbox_2_28": {
+    "value": "0x0"
+   },
+   "sbox_2_29": {
+    "value": "0x0"
+   },
+   "sbox_2_30": {
+    "value": "0x0"
+   },
+   "sbox_2_31": {
+    "value": "0x0"
+   },
+   "sbox_2_32": {
+    "value": "0x4"
+   },
+   "xor_2_33": {
+    "value": "0x0004000040000004"
+   },
+   "rot_2_34": {
+    "value": "0x00400000"
+   },
+   "rot_2_35": {
+    "value": "0x00000044"
+   },
+   "xor_2_36": {
+    "value": "0x0044000040000044"
+   },
+   "rot_2_37": {
+    "value": "0x44000000"
+   },
+   "rot_2_38": {
+    "value": "0x00004440"
+   },
+   "xor_2_39": {
+    "value": "0x4404000040004444"
+   },
+   "rot_2_40": {
+    "value": "0x04000044"
+   },
+   "rot_2_41": {
+    "value": "0x00444440"
+   },
+   "xor_2_42": {
+    "value": "0x0444004440444404"
+   },
+   "rot_2_43": {
+    "value": "0x04404440"
+   },
+   "rot_2_44": {
+    "value": "0x40440444"
+   },
+   "xor_2_45": {
+    "value": "0x4044444000444000"
+   },
+   "xor_2_46": {
+    "value": "0x4400440440000404"
+   },
+   "permutation_2_47": {
+    "value": "0x0004400444440400"
+   },
+   "permutation_2_48": {
+    "value": "0x4400444044400040"
+   },
+   "xor_2_71": {
+    "value": "0x00044004444404004400444044400040"
+   },
+   "cipher_output_2_73": {
+    "value": "0x00044004444404004400444044400040"
+   }
+  }
+ },
+ "characteristic_trails": {
+  "28": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 40
+  },
+  "35": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 40
+  },
+  "31": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 40
+  },
+  "37": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 40
+  },
+  "32": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 40
+  },
+  "33": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "36": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "30": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "27": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "34": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "29": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 41
+  },
+  "38": {
+   "trails": [],
+   "truncated": false,
+   "seconds": 42
+  },
+  "26": {
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 26,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 71
+  }
+ },
+ "characteristics_per_weight": {
+  "29": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "27": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "28": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "30": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "32": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "33": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "34": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "35": {
+   "count": 0,
+   "complete": true,
+   "seconds": 1,
+   "characteristics": []
+  },
+  "26": {
+   "count": 1,
+   "complete": true,
+   "seconds": 3,
+   "characteristics": [
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0x4"
+      },
+      "sbox_0_3": {
+       "value": "0x4"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x4"
+      },
+      "sbox_0_20": {
+       "value": "0x4"
+      },
+      "sbox_0_21": {
+       "value": "0x4"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0404400000000000"
+      },
+      "rot_0_34": {
+       "value": "0x40440000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x4404000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x04000044"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x0004404400000000"
+      },
+      "rot_0_40": {
+       "value": "0x04404400"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x4044440000000000"
+      },
+      "rot_0_43": {
+       "value": "0x40040444"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x4000440000000000"
+      },
+      "xor_0_46": {
+       "value": "0x0044000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x4400000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0x4400004000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "xor_1_0": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x4"
+      },
+      "sbox_1_2": {
+       "value": "0x4"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x4"
+      },
+      "sbox_1_18": {
+       "value": "0x4"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x4"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000004000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000400"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x4400040000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00040044"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0004000400000000"
+      },
+      "rot_1_40": {
+       "value": "0x04000400"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x4000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00040000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000400000000"
+      },
+      "xor_1_46": {
+       "value": "0x4000000400000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0004000040000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000004"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "xor_2_0": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    }
+   ]
+  },
+  "36": {
+   "count": 6,
+   "complete": true,
+   "seconds": 9,
+   "characteristics": [
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xf"
+      },
+      "sbox_0_3": {
+       "value": "0xf"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xf"
+      },
+      "sbox_0_20": {
+       "value": "0xf"
+      },
+      "sbox_0_21": {
+       "value": "0xf"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0f0ff00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xf0ff0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xff0f000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0f0000ff"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000ff0ff00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0ff0ff00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xf0ffff0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xf00f0fff"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xf000ff0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00ff000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xff00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xff0000f000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xff00000000000000ff0000f000000000"
+      },
+      "xor_1_0": {
+       "value": "0xff00000000000000ff0000f000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xd"
+      },
+      "sbox_1_2": {
+       "value": "0xd"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xd"
+      },
+      "sbox_1_18": {
+       "value": "0xd"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xd"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000d000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000d00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xdd000d0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000d00dd"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000d000d00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0d000d00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xd000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000d0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000d00000000"
+      },
+      "xor_1_46": {
+       "value": "0xd000000d00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000d0000d0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000d"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "xor_2_0": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xe"
+      },
+      "sbox_0_3": {
+       "value": "0xe"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xe"
+      },
+      "sbox_0_20": {
+       "value": "0xe"
+      },
+      "sbox_0_21": {
+       "value": "0xe"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0e0ee00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xe0ee0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xee0e000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0e0000ee"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000ee0ee00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0ee0ee00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xe0eeee0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xe00e0eee"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xe000ee0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00ee000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xee00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xee0000e000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xee00000000000000ee0000e000000000"
+      },
+      "xor_1_0": {
+       "value": "0xee00000000000000ee0000e000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x5"
+      },
+      "sbox_1_2": {
+       "value": "0x5"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x5"
+      },
+      "sbox_1_18": {
+       "value": "0x5"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x5"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000005000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000500"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x5500050000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00050055"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0005000500000000"
+      },
+      "rot_1_40": {
+       "value": "0x05000500"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x5000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00050000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000500000000"
+      },
+      "xor_1_46": {
+       "value": "0x5000000500000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0005000050000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000005"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "xor_2_0": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xc"
+      },
+      "sbox_0_3": {
+       "value": "0xc"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xc"
+      },
+      "sbox_0_20": {
+       "value": "0xc"
+      },
+      "sbox_0_21": {
+       "value": "0xc"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0c0cc00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xc0cc0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xcc0c000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0c0000cc"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000cc0cc00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0cc0cc00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xc0cccc0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xc00c0ccc"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xc000cc0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00cc000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xcc00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xcc0000c000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xcc00000000000000cc0000c000000000"
+      },
+      "xor_1_0": {
+       "value": "0xcc00000000000000cc0000c000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xc"
+      },
+      "sbox_1_2": {
+       "value": "0xc"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xc"
+      },
+      "sbox_1_18": {
+       "value": "0xc"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xc"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000c000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000c00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xcc000c0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000c00cc"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000c000c00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0c000c00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xc000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000c0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000c00000000"
+      },
+      "xor_1_46": {
+       "value": "0xc000000c00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000c0000c0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000c"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "xor_2_0": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xe"
+      },
+      "sbox_0_3": {
+       "value": "0xe"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xe"
+      },
+      "sbox_0_20": {
+       "value": "0xe"
+      },
+      "sbox_0_21": {
+       "value": "0xe"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0e0ee00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xe0ee0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xee0e000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0e0000ee"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000ee0ee00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0ee0ee00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xe0eeee0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xe00e0eee"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xe000ee0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00ee000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xee00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xee0000e000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xee00000000000000ee0000e000000000"
+      },
+      "xor_1_0": {
+       "value": "0xee00000000000000ee0000e000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xc"
+      },
+      "sbox_1_2": {
+       "value": "0xc"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xc"
+      },
+      "sbox_1_18": {
+       "value": "0xc"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xc"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000c000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000c00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xcc000c0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000c00cc"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000c000c00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0c000c00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xc000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000c0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000c00000000"
+      },
+      "xor_1_46": {
+       "value": "0xc000000c00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000c0000c0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000c"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "xor_2_0": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xf"
+      },
+      "sbox_0_3": {
+       "value": "0xf"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xf"
+      },
+      "sbox_0_20": {
+       "value": "0xf"
+      },
+      "sbox_0_21": {
+       "value": "0xf"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0f0ff00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xf0ff0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xff0f000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0f0000ff"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000ff0ff00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0ff0ff00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xf0ffff0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xf00f0fff"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xf000ff0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00ff000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xff00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xff0000f000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xff00000000000000ff0000f000000000"
+      },
+      "xor_1_0": {
+       "value": "0xff00000000000000ff0000f000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xc"
+      },
+      "sbox_1_2": {
+       "value": "0xc"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xc"
+      },
+      "sbox_1_18": {
+       "value": "0xc"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xc"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000c000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000c00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xcc000c0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000c00cc"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000c000c00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0c000c00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xc000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000c0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000c00000000"
+      },
+      "xor_1_46": {
+       "value": "0xc000000c00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000c0000c0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000c"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "xor_2_0": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xd"
+      },
+      "sbox_0_3": {
+       "value": "0xd"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xd"
+      },
+      "sbox_0_20": {
+       "value": "0xd"
+      },
+      "sbox_0_21": {
+       "value": "0xd"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0d0dd00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xd0dd0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xdd0d000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0d0000dd"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000dd0dd00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0dd0dd00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xd0dddd0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xd00d0ddd"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xd000dd0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00dd000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xdd00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xdd0000d000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "xor_1_0": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xc"
+      },
+      "sbox_1_2": {
+       "value": "0xc"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xc"
+      },
+      "sbox_1_18": {
+       "value": "0xc"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xc"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000c000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000c00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xcc000c0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000c00cc"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000c000c00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0c000c00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xc000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000c0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000c00000000"
+      },
+      "xor_1_46": {
+       "value": "0xc000000c00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000c0000c0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000c"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "xor_2_0": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    }
+   ]
+  },
+  "31": {
+   "count": 7,
+   "complete": true,
+   "seconds": 11,
+   "characteristics": [
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0x3"
+      },
+      "sbox_0_3": {
+       "value": "0x3"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x3"
+      },
+      "sbox_0_20": {
+       "value": "0x3"
+      },
+      "sbox_0_21": {
+       "value": "0x3"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0303300000000000"
+      },
+      "rot_0_34": {
+       "value": "0x30330000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x3303000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x03000033"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x0003303300000000"
+      },
+      "rot_0_40": {
+       "value": "0x03303300"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x3033330000000000"
+      },
+      "rot_0_43": {
+       "value": "0x30030333"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x3000330000000000"
+      },
+      "xor_0_46": {
+       "value": "0x0033000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x3300000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0x3300003000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0x33000000000000003300003000000000"
+      },
+      "xor_1_0": {
+       "value": "0x33000000000000003300003000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x5"
+      },
+      "sbox_1_2": {
+       "value": "0x5"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x5"
+      },
+      "sbox_1_18": {
+       "value": "0x5"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x5"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000005000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000500"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x5500050000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00050055"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0005000500000000"
+      },
+      "rot_1_40": {
+       "value": "0x05000500"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x5000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00050000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000500000000"
+      },
+      "xor_1_46": {
+       "value": "0x5000000500000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0005000050000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000005"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "xor_2_0": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xc"
+      },
+      "sbox_0_3": {
+       "value": "0xc"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xc"
+      },
+      "sbox_0_20": {
+       "value": "0xc"
+      },
+      "sbox_0_21": {
+       "value": "0xc"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0c0cc00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xc0cc0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xcc0c000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0c0000cc"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000cc0cc00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0cc0cc00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xc0cccc0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xc00c0ccc"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xc000cc0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00cc000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xcc00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xcc0000c000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xcc00000000000000cc0000c000000000"
+      },
+      "xor_1_0": {
+       "value": "0xcc00000000000000cc0000c000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x4"
+      },
+      "sbox_1_2": {
+       "value": "0x4"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x4"
+      },
+      "sbox_1_18": {
+       "value": "0x4"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x4"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000004000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000400"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x4400040000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00040044"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0004000400000000"
+      },
+      "rot_1_40": {
+       "value": "0x04000400"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x4000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00040000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000400000000"
+      },
+      "xor_1_46": {
+       "value": "0x4000000400000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0004000040000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000004"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "xor_2_0": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0x3"
+      },
+      "sbox_0_3": {
+       "value": "0x3"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x3"
+      },
+      "sbox_0_20": {
+       "value": "0x3"
+      },
+      "sbox_0_21": {
+       "value": "0x3"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0303300000000000"
+      },
+      "rot_0_34": {
+       "value": "0x30330000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x3303000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x03000033"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x0003303300000000"
+      },
+      "rot_0_40": {
+       "value": "0x03303300"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x3033330000000000"
+      },
+      "rot_0_43": {
+       "value": "0x30030333"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x3000330000000000"
+      },
+      "xor_0_46": {
+       "value": "0x0033000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x3300000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0x3300003000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0x33000000000000003300003000000000"
+      },
+      "xor_1_0": {
+       "value": "0x33000000000000003300003000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xd"
+      },
+      "sbox_1_2": {
+       "value": "0xd"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xd"
+      },
+      "sbox_1_18": {
+       "value": "0xd"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xd"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000d000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000d00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xdd000d0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000d00dd"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000d000d00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0d000d00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xd000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000d0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000d00000000"
+      },
+      "xor_1_46": {
+       "value": "0xd000000d00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000d0000d0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000d"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "xor_2_0": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0x4"
+      },
+      "sbox_0_3": {
+       "value": "0x4"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x4"
+      },
+      "sbox_0_20": {
+       "value": "0x4"
+      },
+      "sbox_0_21": {
+       "value": "0x4"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0404400000000000"
+      },
+      "rot_0_34": {
+       "value": "0x40440000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x4404000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x04000044"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x0004404400000000"
+      },
+      "rot_0_40": {
+       "value": "0x04404400"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x4044440000000000"
+      },
+      "rot_0_43": {
+       "value": "0x40040444"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x4000440000000000"
+      },
+      "xor_0_46": {
+       "value": "0x0044000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x4400000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0x4400004000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "xor_1_0": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xc"
+      },
+      "sbox_1_2": {
+       "value": "0xc"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xc"
+      },
+      "sbox_1_18": {
+       "value": "0xc"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xc"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000c000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000c00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xcc000c0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000c00cc"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000c000c00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0c000c00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xc000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000c0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000c00000000"
+      },
+      "xor_1_46": {
+       "value": "0xc000000c00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000c0000c0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000c"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "xor_2_0": {
+       "value": "0x000c0000c0000000000000000000000c"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0x4"
+      },
+      "sbox_0_3": {
+       "value": "0x4"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0x4"
+      },
+      "sbox_0_20": {
+       "value": "0x4"
+      },
+      "sbox_0_21": {
+       "value": "0x4"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0404400000000000"
+      },
+      "rot_0_34": {
+       "value": "0x40440000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0x4404000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x04000044"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x0004404400000000"
+      },
+      "rot_0_40": {
+       "value": "0x04404400"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0x4044440000000000"
+      },
+      "rot_0_43": {
+       "value": "0x40040444"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0x4000440000000000"
+      },
+      "xor_0_46": {
+       "value": "0x0044000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0x4400000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0x4400004000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "xor_1_0": {
+       "value": "0x44000000000000004400004000000000"
+      },
+      "sbox_1_1": {
+       "value": "0xd"
+      },
+      "sbox_1_2": {
+       "value": "0xd"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0xd"
+      },
+      "sbox_1_18": {
+       "value": "0xd"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0xd"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x000000d000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000d00"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0xdd000d0000000000"
+      },
+      "rot_1_37": {
+       "value": "0x000d00dd"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x000d000d00000000"
+      },
+      "rot_1_40": {
+       "value": "0x0d000d00"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0xd000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x000d0000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000d00000000"
+      },
+      "xor_1_46": {
+       "value": "0xd000000d00000000"
+      },
+      "permutation_1_47": {
+       "value": "0x000d0000d0000000"
+      },
+      "permutation_1_48": {
+       "value": "0x000000000000000d"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "xor_2_0": {
+       "value": "0x000d0000d0000000000000000000000d"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xd"
+      },
+      "sbox_0_3": {
+       "value": "0xd"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xd"
+      },
+      "sbox_0_20": {
+       "value": "0xd"
+      },
+      "sbox_0_21": {
+       "value": "0xd"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0d0dd00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xd0dd0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xdd0d000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0d0000dd"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000dd0dd00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0dd0dd00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xd0dddd0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xd00d0ddd"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xd000dd0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00dd000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xdd00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xdd0000d000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "xor_1_0": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x5"
+      },
+      "sbox_1_2": {
+       "value": "0x5"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x5"
+      },
+      "sbox_1_18": {
+       "value": "0x5"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x5"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000005000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000500"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x5500050000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00050055"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0005000500000000"
+      },
+      "rot_1_40": {
+       "value": "0x05000500"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x5000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00050000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000500000000"
+      },
+      "xor_1_46": {
+       "value": "0x5000000500000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0005000050000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000005"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "xor_2_0": {
+       "value": "0x00050000500000000000000000000005"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    },
+    {
+     "components_values": {
+      "plaintext": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "key": {
+       "value": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "xor_0_0": {
+       "value": "0x04400000000000000044400000000000"
+      },
+      "sbox_0_1": {
+       "value": "0x0"
+      },
+      "sbox_0_2": {
+       "value": "0xd"
+      },
+      "sbox_0_3": {
+       "value": "0xd"
+      },
+      "sbox_0_4": {
+       "value": "0x0"
+      },
+      "sbox_0_5": {
+       "value": "0x0"
+      },
+      "sbox_0_6": {
+       "value": "0x0"
+      },
+      "sbox_0_7": {
+       "value": "0x0"
+      },
+      "sbox_0_8": {
+       "value": "0x0"
+      },
+      "sbox_0_9": {
+       "value": "0x0"
+      },
+      "sbox_0_10": {
+       "value": "0x0"
+      },
+      "sbox_0_11": {
+       "value": "0x0"
+      },
+      "sbox_0_12": {
+       "value": "0x0"
+      },
+      "sbox_0_13": {
+       "value": "0x0"
+      },
+      "sbox_0_14": {
+       "value": "0x0"
+      },
+      "sbox_0_15": {
+       "value": "0x0"
+      },
+      "sbox_0_16": {
+       "value": "0x0"
+      },
+      "sbox_0_17": {
+       "value": "0x0"
+      },
+      "sbox_0_18": {
+       "value": "0x0"
+      },
+      "sbox_0_19": {
+       "value": "0xd"
+      },
+      "sbox_0_20": {
+       "value": "0xd"
+      },
+      "sbox_0_21": {
+       "value": "0xd"
+      },
+      "sbox_0_22": {
+       "value": "0x0"
+      },
+      "sbox_0_23": {
+       "value": "0x0"
+      },
+      "sbox_0_24": {
+       "value": "0x0"
+      },
+      "sbox_0_25": {
+       "value": "0x0"
+      },
+      "sbox_0_26": {
+       "value": "0x0"
+      },
+      "sbox_0_27": {
+       "value": "0x0"
+      },
+      "sbox_0_28": {
+       "value": "0x0"
+      },
+      "sbox_0_29": {
+       "value": "0x0"
+      },
+      "sbox_0_30": {
+       "value": "0x0"
+      },
+      "sbox_0_31": {
+       "value": "0x0"
+      },
+      "sbox_0_32": {
+       "value": "0x0"
+      },
+      "xor_0_33": {
+       "value": "0x0d0dd00000000000"
+      },
+      "rot_0_34": {
+       "value": "0xd0dd0000"
+      },
+      "rot_0_35": {
+       "value": "0x00000000"
+      },
+      "xor_0_36": {
+       "value": "0xdd0d000000000000"
+      },
+      "rot_0_37": {
+       "value": "0x0d0000dd"
+      },
+      "rot_0_38": {
+       "value": "0x00000000"
+      },
+      "xor_0_39": {
+       "value": "0x000dd0dd00000000"
+      },
+      "rot_0_40": {
+       "value": "0x0dd0dd00"
+      },
+      "rot_0_41": {
+       "value": "0x00000000"
+      },
+      "xor_0_42": {
+       "value": "0xd0dddd0000000000"
+      },
+      "rot_0_43": {
+       "value": "0xd00d0ddd"
+      },
+      "rot_0_44": {
+       "value": "0x00000000"
+      },
+      "xor_0_45": {
+       "value": "0xd000dd0000000000"
+      },
+      "xor_0_46": {
+       "value": "0x00dd000000000000"
+      },
+      "permutation_0_47": {
+       "value": "0xdd00000000000000"
+      },
+      "permutation_0_48": {
+       "value": "0xdd0000d000000000"
+      },
+      "intermediate_output_0_50": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "xor_1_0": {
+       "value": "0xdd00000000000000dd0000d000000000"
+      },
+      "sbox_1_1": {
+       "value": "0x4"
+      },
+      "sbox_1_2": {
+       "value": "0x4"
+      },
+      "sbox_1_3": {
+       "value": "0x0"
+      },
+      "sbox_1_4": {
+       "value": "0x0"
+      },
+      "sbox_1_5": {
+       "value": "0x0"
+      },
+      "sbox_1_6": {
+       "value": "0x0"
+      },
+      "sbox_1_7": {
+       "value": "0x0"
+      },
+      "sbox_1_8": {
+       "value": "0x0"
+      },
+      "sbox_1_9": {
+       "value": "0x0"
+      },
+      "sbox_1_10": {
+       "value": "0x0"
+      },
+      "sbox_1_11": {
+       "value": "0x0"
+      },
+      "sbox_1_12": {
+       "value": "0x0"
+      },
+      "sbox_1_13": {
+       "value": "0x0"
+      },
+      "sbox_1_14": {
+       "value": "0x0"
+      },
+      "sbox_1_15": {
+       "value": "0x0"
+      },
+      "sbox_1_16": {
+       "value": "0x0"
+      },
+      "sbox_1_17": {
+       "value": "0x4"
+      },
+      "sbox_1_18": {
+       "value": "0x4"
+      },
+      "sbox_1_19": {
+       "value": "0x0"
+      },
+      "sbox_1_20": {
+       "value": "0x0"
+      },
+      "sbox_1_21": {
+       "value": "0x0"
+      },
+      "sbox_1_22": {
+       "value": "0x0"
+      },
+      "sbox_1_23": {
+       "value": "0x4"
+      },
+      "sbox_1_24": {
+       "value": "0x0"
+      },
+      "sbox_1_25": {
+       "value": "0x0"
+      },
+      "sbox_1_26": {
+       "value": "0x0"
+      },
+      "sbox_1_27": {
+       "value": "0x0"
+      },
+      "sbox_1_28": {
+       "value": "0x0"
+      },
+      "sbox_1_29": {
+       "value": "0x0"
+      },
+      "sbox_1_30": {
+       "value": "0x0"
+      },
+      "sbox_1_31": {
+       "value": "0x0"
+      },
+      "sbox_1_32": {
+       "value": "0x0"
+      },
+      "xor_1_33": {
+       "value": "0x0000004000000000"
+      },
+      "rot_1_34": {
+       "value": "0x00000400"
+      },
+      "rot_1_35": {
+       "value": "0x00000000"
+      },
+      "xor_1_36": {
+       "value": "0x4400040000000000"
+      },
+      "rot_1_37": {
+       "value": "0x00040044"
+      },
+      "rot_1_38": {
+       "value": "0x00000000"
+      },
+      "xor_1_39": {
+       "value": "0x0004000400000000"
+      },
+      "rot_1_40": {
+       "value": "0x04000400"
+      },
+      "rot_1_41": {
+       "value": "0x00000000"
+      },
+      "xor_1_42": {
+       "value": "0x4000000000000000"
+      },
+      "rot_1_43": {
+       "value": "0x00040000"
+      },
+      "rot_1_44": {
+       "value": "0x00000000"
+      },
+      "xor_1_45": {
+       "value": "0x0000000400000000"
+      },
+      "xor_1_46": {
+       "value": "0x4000000400000000"
+      },
+      "permutation_1_47": {
+       "value": "0x0004000040000000"
+      },
+      "permutation_1_48": {
+       "value": "0x0000000000000004"
+      },
+      "intermediate_output_1_50": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "xor_2_0": {
+       "value": "0x00040000400000000000000000000004"
+      },
+      "sbox_2_1": {
+       "value": "0x0"
+      },
+      "sbox_2_2": {
+       "value": "0x0"
+      },
+      "sbox_2_3": {
+       "value": "0x0"
+      },
+      "sbox_2_4": {
+       "value": "0x4"
+      },
+      "sbox_2_5": {
+       "value": "0x0"
+      },
+      "sbox_2_6": {
+       "value": "0x0"
+      },
+      "sbox_2_7": {
+       "value": "0x0"
+      },
+      "sbox_2_8": {
+       "value": "0x0"
+      },
+      "sbox_2_9": {
+       "value": "0x4"
+      },
+      "sbox_2_10": {
+       "value": "0x0"
+      },
+      "sbox_2_11": {
+       "value": "0x0"
+      },
+      "sbox_2_12": {
+       "value": "0x0"
+      },
+      "sbox_2_13": {
+       "value": "0x0"
+      },
+      "sbox_2_14": {
+       "value": "0x0"
+      },
+      "sbox_2_15": {
+       "value": "0x0"
+      },
+      "sbox_2_16": {
+       "value": "0x0"
+      },
+      "sbox_2_17": {
+       "value": "0x0"
+      },
+      "sbox_2_18": {
+       "value": "0x0"
+      },
+      "sbox_2_19": {
+       "value": "0x0"
+      },
+      "sbox_2_20": {
+       "value": "0x0"
+      },
+      "sbox_2_21": {
+       "value": "0x0"
+      },
+      "sbox_2_22": {
+       "value": "0x0"
+      },
+      "sbox_2_23": {
+       "value": "0x0"
+      },
+      "sbox_2_24": {
+       "value": "0x0"
+      },
+      "sbox_2_25": {
+       "value": "0x0"
+      },
+      "sbox_2_26": {
+       "value": "0x0"
+      },
+      "sbox_2_27": {
+       "value": "0x0"
+      },
+      "sbox_2_28": {
+       "value": "0x0"
+      },
+      "sbox_2_29": {
+       "value": "0x0"
+      },
+      "sbox_2_30": {
+       "value": "0x0"
+      },
+      "sbox_2_31": {
+       "value": "0x0"
+      },
+      "sbox_2_32": {
+       "value": "0x4"
+      },
+      "xor_2_33": {
+       "value": "0x0004000040000004"
+      },
+      "rot_2_34": {
+       "value": "0x00400000"
+      },
+      "rot_2_35": {
+       "value": "0x00000044"
+      },
+      "xor_2_36": {
+       "value": "0x0044000040000044"
+      },
+      "rot_2_37": {
+       "value": "0x44000000"
+      },
+      "rot_2_38": {
+       "value": "0x00004440"
+      },
+      "xor_2_39": {
+       "value": "0x4404000040004444"
+      },
+      "rot_2_40": {
+       "value": "0x04000044"
+      },
+      "rot_2_41": {
+       "value": "0x00444440"
+      },
+      "xor_2_42": {
+       "value": "0x0444004440444404"
+      },
+      "rot_2_43": {
+       "value": "0x04404440"
+      },
+      "rot_2_44": {
+       "value": "0x40440444"
+      },
+      "xor_2_45": {
+       "value": "0x4044444000444000"
+      },
+      "xor_2_46": {
+       "value": "0x4400440440000404"
+      },
+      "permutation_2_47": {
+       "value": "0x0004400444440400"
+      },
+      "permutation_2_48": {
+       "value": "0x4400444044400040"
+      },
+      "xor_2_71": {
+       "value": "0x00044004444404004400444044400040"
+      },
+      "cipher_output_2_73": {
+       "value": "0x00044004444404004400444044400040"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "other_characteristics": [
+  {
+   "weight": 36,
+   "index": 2,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 467
+  },
+  {
+   "weight": 36,
+   "index": 0,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 468
+  },
+  {
+   "weight": 36,
+   "index": 1,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 468
+  },
+  {
+   "weight": 31,
+   "index": 0,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 461
+  },
+  {
+   "weight": 31,
+   "index": 2,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 461
+  },
+  {
+   "weight": 31,
+   "index": 4,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 461
+  },
+  {
+   "weight": 36,
+   "index": 3,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 462
+  },
+  {
+   "weight": 31,
+   "index": 3,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 461
+  },
+  {
+   "weight": 31,
+   "index": 1,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 463
+  },
+  {
+   "weight": 31,
+   "index": 6,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 462
+  },
+  {
+   "weight": 31,
+   "index": 5,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 31,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 462
+  },
+  {
+   "weight": 36,
+   "index": 5,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 464
+  },
+  {
+   "weight": 36,
+   "index": 4,
+   "trails": [
+    {
+     "sign": 1,
+     "weight": 36,
+     "key_mask": "0x0"
+    }
+   ],
+   "truncated": false,
+   "seconds": 465
+  }
+ ],
+ "errors": [],
+ "nonlinear_active": 13,
+ "characteristic_key_dependence": {
+  "key_bits_claasp_index": [],
+  "average_times_2^max_weight": 1,
+  "max_weight": 26,
+  "distribution": [
+   {
+    "p_times_2^max_weight": 1,
+    "fraction_of_keys": 1.0
+   }
+  ],
+  "key_dependent": false
+ },
+ "contributions_per_weight": {
+  "28": 0,
+  "35": 0,
+  "31": 0,
+  "37": 0,
+  "32": 0,
+  "33": 0,
+  "36": 0,
+  "30": 0,
+  "27": 0,
+  "34": 0,
+  "29": 0,
+  "38": 0,
+  "26": 1.4901161193847656e-08
+ },
+ "tail_fraction": 0.0,
+ "series_open": false,
+ "differential_average_times_2^w": 1.224609375,
+ "differential_key_dependence": {
+  "key_bits_claasp_index": [],
+  "average_times_2^max_weight": 1254,
+  "max_weight": 36,
+  "distribution": [
+   {
+    "p_times_2^max_weight": 1254,
+    "fraction_of_keys": 1.0
+   }
+  ],
+  "key_dependent": false
+ },
+ "differential_analyzed_characteristics": 14,
+ "differential_analyzed_fraction": 1.0,
+ "extended_key_size": 512,
+ "extended_key_size_note": "master key_bit_size (see arguments.cipher_args) times the number of independent round-key copies needed for this many rounds -- not the same as the master key size"
+}
