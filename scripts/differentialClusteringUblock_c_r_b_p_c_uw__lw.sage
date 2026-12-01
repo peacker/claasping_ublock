@@ -3,7 +3,7 @@ import sys, time
 if len(sys.argv) < 7:
     print("too few arguments")
     sys.exit(1)
-elif len(sys.argv) > 9:
+elif len(sys.argv) > 8:
     print("too many arguments")
     sys.exit(1)
 

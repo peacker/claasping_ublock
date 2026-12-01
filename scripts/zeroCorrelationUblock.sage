@@ -388,8 +388,8 @@ if __name__ == "__main__":
         sys.exit(1)
 
     try:
-        num_cores = int(sys.argv[1])
-        num_rounds = int(sys.argv[2])
+        num_rounds = int(sys.argv[1])
+        num_cores = int(sys.argv[2])
         block_size = int(sys.argv[3])
         key_size = int(sys.argv[4])
         input_hw = int(sys.argv[5])
