@@ -32,11 +32,9 @@ uBlock, which the checker verifies.
 The new six-round records cover weights 96--118 for uBlock-128 and 170--198
 for uBlock-256. They contain 1,494 and 1,890 trails, respectively. Their
 effective weights are **92.980570291** and **167.401474861**. Rounded to
-three decimals, these are **92.981** and **167.401**; the manuscript currently
-lists 92.985 and 167.402. The minimum trail weights in these records are 96
-and 170; the manuscript currently lists 96 and 171. Reconcile those table
-entries before submission. The saved endpoints and full weight ranges are in
-the bundle filenames.
+three decimals, these are **92.981** and **167.401**, as in the manuscript.
+The minimum trail weights are 96 and 170. The saved endpoints and full weight
+ranges are in the bundle filenames.
 
 These are sums over the recorded weight windows, not complete endpoint
 probabilities. The summaries are not KISSAT proof transcripts and do not by

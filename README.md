@@ -84,8 +84,7 @@ wrong-key filtering assumption, not an implemented recovery attack.
 
 `scripts/fse/recompute_cluster_table.py` checks the six bounded three- to
 five-round clustering rows and optionally recomputes the two six-round rows
-from saved CLAASP weight-bucket logs. The new six-round sums differ slightly
-from the current manuscript values. See
+from saved CLAASP weight-bucket logs. See
 `results/clustering/README.md` for the bundled logs and reproduction command.
 You can also pass a directory of extracted logs as its argument:
 
