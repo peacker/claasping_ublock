@@ -1,4 +1,4 @@
-"""Recompute six bounded clustering entries from saved CLAASP search logs.
+"""Recompute bounded clustering entries from saved CLAASP search logs.
 
 Run from the artifact root with standard Python:
 
@@ -26,6 +26,11 @@ ROWS = (
     ("r5_256", 256, 5, 116, 131, 111.927),
 )
 
+ROUND6_ROWS = (
+    ("r6", 128, 6, 96, 118),
+    ("r6_256", 256, 6, 170, 198),
+)
+
 
 def compute_row(root, directory, block, rounds, first_weight, last_weight):
     files = sorted((root / directory).glob("xor_differential_weight__*"))
@@ -50,6 +55,8 @@ def compute_row(root, directory, block, rounds, first_weight, last_weight):
         content = path.read_text()
         weight_line = content.splitlines()[0].strip()
         listed = [float(value) for value in re.findall(r"'total_weight': ([0-9.]+)", content)]
+        if any(weight < lower or weight > upper for weight in listed):
+            raise ValueError(f"trail weight outside the file's range in {path}")
         if not weight_line.startswith("Weight: "):
             raise ValueError(f"reported weight missing from {path}")
         weight_text = weight_line.removeprefix("Weight: ")
@@ -81,6 +88,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("results_root", type=Path,
                         help="directory containing the archived CLAASP clustering logs")
+    parser.add_argument("--include-round6", action="store_true",
+                        help="also print the six-round values from the new archive records")
     args = parser.parse_args()
     root = args.results_root
     for directory, block, rounds, first, last, paper_value in ROWS:
@@ -89,6 +98,11 @@ def main():
             raise ValueError(f"{directory}: {computed:.6f} disagrees with paper value {paper_value}")
         print(f"uBlock-{block}, {rounds} rounds, {first}--{last}: "
               f"{computed:.9f} from {trails} trails in {count} CLAASP bucket logs")
+    if args.include_round6:
+        for directory, block, rounds, first, last in ROUND6_ROWS:
+            computed, count, trails = compute_row(root, directory, block, rounds, first, last)
+            print(f"uBlock-{block}, {rounds} rounds, {first}--{last}: "
+                  f"{computed:.9f} from {trails} trails in {count} CLAASP bucket logs")
 
 
 if __name__ == "__main__":

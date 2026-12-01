@@ -72,7 +72,7 @@ quasidifferential driver can generate per-endpoint JSON records, but the
 original records and an endpoint/option manifest for the manuscript's tables
 are still needed to reproduce those numbers exactly. The new differential,
 linear, differential--linear, impossible-differential, zero-correlation, and
-clustering scripts are search drivers. Saved three- to five-round clustering
+clustering scripts are search drivers. Saved three- to six-round clustering
 logs are included in `results/clustering/`; other original search outputs and
 solver logs are not included on `main`. The clustering driver requires CLAASP's SAT
 dependencies, including Espresso and KISSAT. Reported optimality claims and
@@ -83,7 +83,9 @@ wrong-key filtering assumption, not an implemented recovery attack.
 ## Table postprocessing
 
 `scripts/fse/recompute_cluster_table.py` checks the six bounded three- to
-five-round clustering rows from the saved CLAASP weight-bucket logs. See
+five-round clustering rows and optionally recomputes the two six-round rows
+from saved CLAASP weight-bucket logs. The new six-round sums differ slightly
+from the current manuscript values. See
 `results/clustering/README.md` for the bundled logs and reproduction command.
 You can also pass a directory of extracted logs as its argument:
 
