@@ -2,9 +2,8 @@
 
 This repository contains the available scripts and the finite trail certificate
 for the uBlock FSE submission. Install [CLAASP](https://github.com/Crypto-TII/claasp)
-with SageMath before running CLAASP scripts. The integral scripts use CLAASP
-`develop`; the bounded quasidifferential check uses
-`feature/quasidifferential-implementation`.
+with SageMath before running CLAASP scripts. The integral scripts and bounded
+quasidifferential check use CLAASP `develop`.
 
 ## Certificate
 
@@ -41,8 +40,8 @@ certificate check above does not require a solver.
   driver for endpoint-characteristic and quasidifferential enumeration.
   `independent_round_keys.py` in the same directory converts the cipher to
   independent round keys and checks encryption equivalence for sampled keys.
-  Run it in a SageMath Python environment with CLAASP's
-  `feature/quasidifferential-implementation` checkout, for example:
+  Run it in a SageMath Python environment with a CLAASP `develop` checkout,
+  for example:
 
   ```sh
   python scripts/quasidifferential/quasidiffublock.py \
